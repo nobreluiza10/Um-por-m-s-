@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Um por Mês",
+  "short_name": "Um por Mês",
+  "description": "Um único hábito novo por mês.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#A3123A",
+  "theme_color": "#A3123A",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

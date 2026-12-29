@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Um por Mês</title>
+<meta name="description" content="Um único hábito novo por mês.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#A3123A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#7A0D2B" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Um por Mês">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="icon" type="image/png" href="icones/icone-192.png">
+<link rel="preload" href="marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="faixa-topo" aria-hidden="true"></div>
+<main id="tela"></main>
+<nav id="menu" aria-label="Menu"></nav>
+<dialog id="folha" aria-labelledby="folha-titulo"></dialog>
+<dialog id="pergunta" aria-labelledby="pergunta-titulo"></dialog>
+<div id="aviso" role="status" aria-live="polite"></div>
+<input type="file" id="arquivo" accept=".json,application/json,.txt,text/plain" hidden>
+<noscript>Este app precisa de JavaScript ligado para funcionar.</noscript>
+<script src="logica.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
